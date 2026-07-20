@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journeville | Corporate Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --primary: #0a3d62;
+            --emerald: #10b981;
+        }
+
+        .tail-container { font-family: 'Inter', system-ui, sans-serif; }
+        .heading-font { font-family: 'Playfair Display', sans-serif; }
+
+        .hero-bg {
+            background: linear-gradient(rgba(10, 61, 98, 0.85), rgba(10, 61, 98, 0.9)), 
+                        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070') center/cover no-repeat;
+        }
+
+        /* Executive Card Styling */
+        .executive-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgb(0 0 0 / 0.1);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .executive-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgb(0 0 0 / 0.15);
+        }
+
+        .executive-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-bottom: 4px solid var(--emerald);
+        }
+
+        .partnership-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .partnership-card:hover {
+            transform: translateY(-8px);
+            background-color: #1e293b;
+        }
+
+        /* Timeline Connector for Mobile */
+        @media (max-width: 768px) {
+            .timeline-before::before { left: 1.5rem !important; }
+        }
+    </style>
+</head>
+<body class="tail-container bg-zinc-50 text-zinc-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center text-white font-bold text-xl">J</div>
+                <span class="heading-font text-2xl md:text-3xl font-bold text-[#0a3d62]">Journeville</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#journey" class="hover:text-emerald-600 transition">Our Journey</a>
+                <a href="#partnerships" class="hover:text-emerald-600 transition">Partnerships</a>
+                <a href="#projects" class="hover:text-emerald-600 transition">Projects</a>
+                <a href="#leadership" class="hover:text-emerald-600 transition">Leadership</a>
+            </div>
+            
+            <button onclick="toggleMobileMenu()" class="md:hidden w-10 h-10 flex items-center justify-center text-xl border rounded-lg">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t p-6 space-y-4">
+            <a href="#journey" class="block font-medium" onclick="toggleMobileMenu()">Our Journey</a>
+            <a href="#partnerships" class="block font-medium" onclick="toggleMobileMenu()">Partnerships</a>
+            <a href="#projects" class="block font-medium" onclick="toggleMobileMenu()">Projects</a>
+            <a href="#leadership" class="block font-medium" onclick="toggleMobileMenu()">Leadership</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg min-h-[90vh] flex items-center text-white relative">
+        <div class="max-w-7xl mx-auto px-6 py-20">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full mb-6 border border-white/20">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                    <span class="uppercase tracking-widest text-xs font-bold">Nigeria • Strategic Development</span>
+                </div>
+                
+                <h1 class="heading-font text-5xl md:text-8xl font-bold leading-tight mb-6">
+                    Building Infrastructure <br class="hidden md:block"> for the Future
+                </h1>
+                
+                <p class="text-lg md:text-xl text-white/80 max-w-xl mb-10">
+                    From International Markets to Smart Cities, Journeville is the catalyst for regional transformation in Northern Nigeria.
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#journey" class="bg-white text-[#0a3d62] px-8 py-4 rounded-xl font-bold hover:bg-emerald-50 transition">
+                        Our Success Story
+                    </a> <a href="Abubakar_Mohammed_Auna_CV_Final.pdf" class="bg-white text-[#0a3d62] px-8 py-4 rounded-xl font-bold hover:bg-emerald-50 transition">
+                        View Company (CV)
+                    </a>
+                    <a href="mailto:journevilleservices@gmail.com" class="border border-white/40 hover:bg-white/10 px-8 py-4 rounded-xl font-bold transition">
+                        Connect With Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="heading-font text-4xl md:text-6xl font-bold text-[#0a3d62]">Strategic Milestones</h2>
+                <div class="w-20 h-1.5 bg-emerald-500 mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border rounded-3xl hover:border-emerald-500 transition group">
+                    <div class="text-4xl font-bold text-emerald-500 mb-4">2017</div>
+                    <h3 class="text-xl font-bold mb-3">The Beginning</h3>
+                    <p class="text-zinc-600">Established the Panteka International Automobile Market project in Kaduna State.</p>
+                </div>
+                <div class="p-8 border rounded-3xl hover:border-emerald-500 transition group">
+                    <div class="text-4xl font-bold text-emerald-500 mb-4">2019</div>
+                    <h3 class="text-xl font-bold mb-3">Expansion</h3>
+                    <p class="text-zinc-600">Partnered with Urban Shelter for the Maje International Trailer Park in Niger State.</p>
+                </div>
+                <div class="p-8 border rounded-3xl hover:border-emerald-500 transition group">
+                    <div class="text-4xl font-bold text-emerald-500 mb-4">2023+</div>
+                    <h3 class="text-xl font-bold mb-3">Scaling High</h3>
+                    <p class="text-zinc-600">New mandates in Nasarawa and Kano for smart housing and motor park developments.</p>
+                </div>
+				
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERSHIPS -->
+    <section id="partnerships" class="py-20 bg-zinc-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="heading-font text-4xl md:text-5xl font-bold">Global & Local Alliances</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="partners-grid">
+                <!-- Content handled by JS render -->
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP TEAM -->
+    <section id="leadership" class="py-24 bg-zinc-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-emerald-600 font-bold tracking-widest text-sm uppercase">The Team</span>
+                <h2 class="heading-font text-4xl md:text-6xl font-bold text-[#0a3d62] mt-2">Executive Leadership</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- MD/CEO -->
+                <div class="executive-card">
+                    <img src="images/profile.JPG" alt="Muhammad Abubakar Auna">
+                    <div class="p-6">
+                        <div class="text-emerald-600 font-bold text-xs uppercase mb-1">Managing Director & CEO</div>
+                        <h3 class="text-xl font-bold text-[#0a3d62] mb-3">Muhammad Abubakar Auna</h3>
+                        <p class="text-sm text-zinc-500 border-t pt-3 italic">Leadership & Strategic Direction</p>
+                    </div>
+                </div>
+
+                <!-- Legal Adviser -->
+                <div class="executive-card">
+                    <img src="image (3).jpg" alt="Barrister Sulaiman Mohammed Doko">
+                    <div class="p-6">
+                        <div class="text-emerald-600 font-bold text-xs uppercase mb-1">Legal Adviser</div>
+                        <h3 class="text-xl font-bold text-[#0a3d62] mb-3">Barrister Sulaiman M. Doko</h3>
+                        <p class="text-sm text-zinc-500 border-t pt-3 italic">Legal & Compliance</p>
+                    </div>
+                </div>
+
+                <!-- Director -->
+                <div class="executive-card">
+                    <img src="image (4).jpg" alt="Isah Mohammed">
+                    <div class="p-6">
+                        <div class="text-emerald-600 font-bold text-xs uppercase mb-1">Director</div>
+                        <h3 class="text-xl font-bold text-[#0a3d62] mb-3">Isah Mohammed</h3>
+                        <p class="text-sm text-zinc-500 border-t pt-3 italic">Operations & Development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- RESOURCE HUB ROW -->
+<section id="resources" class="py-12 bg-white border-t border-b">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Image Gallery Link -->
+            <a href="images_page.php" class="group flex items-center justify-between p-6 bg-zinc-50 rounded-2xl border-2 border-transparent hover:border-emerald-500 hover:bg-white transition-all duration-300">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-images"></i>
+                    </div>
+                    <div class="text-left">
+                        <h4 class="font-bold text-[#0a3d62]">Image Gallery</h4>
+                        <p class="text-xs text-zinc-500">Project photos & site visits</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right text-zinc-300 group-hover:text-emerald-500 group-hover:translate-x-1 transition-all"></i>
+            </a>
+
+            <!-- Document Gallery Link -->
+            <a href="duc_images.php" class="group flex items-center justify-between p-6 bg-zinc-50 rounded-2xl border-2 border-transparent hover:border-emerald-500 hover:bg-white transition-all duration-300">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <div class="text-left">
+                        <h4 class="font-bold text-[#0a3d62]">Document Gallery</h4>
+                        <p class="text-xs text-zinc-500">Company profiles & catalogs</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right text-zinc-300 group-hover:text-emerald-500 group-hover:translate-x-1 transition-all"></i>
+            </a>
+
+            <!-- Recent Document (Direct PDF Link) -->
+            <a href="pdfs_page.php" target="_blank" class="group flex items-center justify-between p-6 bg-zinc-50 rounded-2xl border-2 border-transparent hover:border-emerald-500 hover:bg-white transition-all duration-300">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <div class="text-left">
+                        <h4 class="font-bold text-[#0a3d62]">Recent Document</h4>
+                        <p class="text-xs text-zinc-500">View latest PDF report</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right text-zinc-300 group-hover:text-emerald-500 group-hover:translate-x-1 transition-all"></i>
+            </a>
+
+        </div>
+    </div>
+</section>
+	
+    <!-- FOOTER -->
+    <footer class="bg-zinc-950 text-zinc-400 py-16 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-3xl text-white mb-6">Ready to work with us?</h2>
+            <a href="mailto:journevilleservices@gmail.com" class="text-emerald-400 text-xl font-medium hover:underline block mb-12">
+                journevilleservices@gmail.com
+            </a>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-sm">© 2026 Journeville Limited. All Rights Reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        const partners = [
+            { name: "Brains & Hammers", desc: "BOT Real Estate Partners", year: "2017" },
+            { name: "Urban Shelter", desc: "Niger State Infrastructure", year: "2019" },
+            { name: "KASUPDA", desc: "Kaduna State Government", year: "2017" },
+            { name: "ATM Homes", desc: "Residential Development", year: "2023" },
+            { name: "Manz Construction", desc: "Spare Parts Market Hub", year: "2023" },
+            { name: "FCDA Abuja", desc: "Transportation Services", year: "2021" },
+			{ 
+  name: "FCDA Abuja", 
+  desc: "Transportation Services and partnership projects, including the erection of signboards across Abuja in collaboration with Journeville and Dan Mama Smart Home at Dan Mama City, Orozo Abuja", 
+  year: "2021–2025" 
+}
+        ];
+
+        function renderPartners() {
+            const grid = document.getElementById('partners-grid');
+            grid.innerHTML = partners.map(p => `
+                <div class="partnership-card bg-zinc-800 p-8 rounded-2xl border border-white/5">
+                    <span class="text-emerald-500 text-xs font-bold">${p.year}</span>
+                    <h4 class="text-lg font-bold text-white mt-1">${p.name}</h4>
+                    <p class="text-zinc-400 text-sm mt-2">${p.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        window.onload = renderPartners;
+    </script>
+</body>
+</html>
