@@ -84,8 +84,8 @@ Update your `.env` file with your MySQL credentials:
 
 ```env
 DB_DATABASE=journville
-DB_USERNAME=your_username
-DB_PASSWORD=your_password
+DB_USERNAME=y
+DB_PASSWORD=
 ```
 
 ### 8. Run migrations
